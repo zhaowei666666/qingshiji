@@ -1,0 +1,36 @@
+{
+  "type": "qsj-plan",
+  "title": "第1周 · 适应期",
+  "from": "2026-12-07",
+  "note": "每个力量动作 3组×12–15次，组间休息60–90秒。最后一组做完感觉还能再做3次就对了。膝盖、腰刺痛就停。",
+  "days": {
+    "1": { "title": "下肢 + 坡度快走", "items": [
+      { "id": "treadmill", "name": "ランニングマシン", "cn": "跑步机坡度快走", "kind": "cardio", "target": "25分钟", "start": "坡度5% · 4.5–5.5km/h", "tip": "先5km/h坡度3%热身5分钟。不扶扶手。" },
+      { "id": "legpress", "name": "レッグプレス", "cn": "坐姿腿举", "kind": "strength", "sets": 3, "reps": "12-15", "start": 40, "step": 5, "tip": "脚跟发力，膝盖不锁死，腰贴靠背。" },
+      { "id": "legcurl", "name": "シーテッドレッグカール", "cn": "坐姿腿弯举", "kind": "strength", "sets": 3, "reps": "12-15", "start": 15, "step": 2.5, "tip": "膝盖对准转轴，回来时配重片不撞响。" }
+    ]},
+    "2": { "title": "上肢 + 单车", "items": [
+      { "id": "bike", "name": "アップライトバイク", "cn": "立式单车", "kind": "cardio", "target": "25分钟", "start": "阻力4–6档 · 70–80rpm", "tip": "踩起来有点费劲但能说话。" },
+      { "id": "chestpress", "name": "チェストプレス", "cn": "坐姿推胸", "kind": "strength", "sets": 3, "reps": "12-15", "start": 20, "step": 2.5, "tip": "把手对准胸口中间，肩膀下沉。" },
+      { "id": "latpull", "name": "ラットプルダウン", "cn": "高位下拉", "kind": "strength", "sets": 3, "reps": "12-15", "start": 30, "step": 2.5, "tip": "拉到锁骨前，不往后仰。" },
+      { "id": "shoulderpress", "name": "ショルダープレス", "cn": "坐姿推肩", "kind": "strength", "sets": 3, "reps": "12-15", "start": 10, "step": 2.5, "tip": "肩膀不耸，不舒服就不加重。" }
+    ]},
+    "3": { "title": "椭圆机 + 核心", "items": [
+      { "id": "elliptical", "name": "クロストレーナー", "cn": "椭圆机", "kind": "cardio", "target": "35–40分钟", "start": "阻力4–6档", "tip": "手脚一起动，脚不离踏板。" },
+      { "id": "abcrunch", "name": "アブドミナルクランチ", "cn": "卷腹机", "kind": "strength", "sets": 3, "reps": "12-15", "start": 10, "step": 2.5, "tip": "用腹部卷，不用手臂拉。" },
+      { "id": "plank", "name": "プランク", "cn": "平板支撑（地垫）", "kind": "time", "sets": 3, "target": "20–30秒", "start": 20, "step": 10, "tip": "太吃力就跪姿做。身体一条直线。" }
+    ]},
+    "4": { "title": "哑铃一站式 + 坡度快走", "items": [
+      { "id": "treadmill", "name": "ランニングマシン", "cn": "跑步机坡度快走", "kind": "cardio", "target": "20分钟", "start": "坡度5% · 4.5–5.5km/h", "tip": "力量练完再走。" },
+      { "id": "gobletsquat", "name": "ゴブレットスクワット", "cn": "坐凳深蹲（抱1只哑铃）", "kind": "strength", "sets": 3, "reps": "12-15", "start": 10, "step": 2, "tip": "屁股往后坐到碰凳子，膝盖不内扣。重量填单只哑铃。" },
+      { "id": "dbrow", "name": "ワンハンドダンベルロウ", "cn": "单臂哑铃划船", "kind": "strength", "sets": 3, "reps": "12-15", "start": 12, "step": 2, "tip": "每边都做这么多次。拉向腰侧。" },
+      { "id": "dbbench", "name": "ダンベルベンチプレス", "cn": "哑铃卧推", "kind": "strength", "sets": 3, "reps": "12-15", "start": 10, "step": 2, "tip": "重量填每只哑铃。" },
+      { "id": "dbrdl", "name": "ダンベルルーマニアンデッドリフト", "cn": "哑铃罗马尼亚硬拉", "kind": "strength", "sets": 3, "reps": "12-15", "start": 12, "step": 2, "tip": "背平直，屁股往后推。腰酸就减重。" }
+    ]},
+    "5": { "title": "臀背 + 单车", "items": [
+      { "id": "bike", "name": "アップライトバイク", "cn": "立式单车", "kind": "cardio", "target": "25分钟", "start": "阻力4–6档", "tip": "" },
+      { "id": "hipthrust", "name": "ヒップスラスト", "cn": "臀推机", "kind": "strength", "sets": 3, "reps": "12-15", "start": 30, "step": 5, "tip": "顶端夹紧1秒，不用腰挺。" },
+      { "id": "seatedrow", "name": "シーテッドロウ", "cn": "坐姿划船（被占用ローロウ）", "kind": "strength", "sets": 3, "reps": "12-15", "start": 25, "step": 2.5, "tip": "挺胸，手肘贴身拉向肚子。" }
+    ]}
+  }
+}
